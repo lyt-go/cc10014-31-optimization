@@ -29,3 +29,11 @@ class EntryPayload(BaseModel):
 class ActionPayload(BaseModel):
     action: str
     remark: str | None = None
+
+
+class SupplementSubmitPayload(BaseModel):
+    """竣工备案补件：编制人把选中的归档日志证据提交到指定竣工报告待办。"""
+    竣工总结ID: int
+    施工日志ID: int
+    编制人: str | None = ""
+    补件说明: str | None = ""

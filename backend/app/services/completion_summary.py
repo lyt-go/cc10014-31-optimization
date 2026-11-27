@@ -11,7 +11,7 @@ class CompletionSummaryService(BaseModuleService):
     MODULE = "completion_summary"
     ENTITY = "竣工报告"
     OPERATION_TERM = "提交报告"
-    LIST_FIELDS = ["修缮项目", "开工日期", "竣工日期", "实际工期", "质量评定", "编制人", "报告版本", "备注说明"]
+    LIST_FIELDS = ["修缮项目", "施工范围", "开工日期", "竣工日期", "实际工期", "质量评定", "编制人", "报告版本", "备注说明"]
     REQUIRED_FIELDS = ["修缮项目", "开工日期", "竣工日期"]
     STATUS_ORDER = ["编制中", "已提交", "已备案", "待补充"]
     ACTION_RULES = {"提交报告": "已提交", "执行备案": "已备案", "退回补充": "待补充"}
